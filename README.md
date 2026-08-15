@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server that lets Claude and other AI apps learn about **Ritik Rana** — bio, experience, projects, skills, and contact info.
 
+Connector link:
+
+https://ritik-rana-mcp.onrender.com/mcp
+
 ## Tools exposed
 
 | Tool | What it does |
